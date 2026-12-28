@@ -9,6 +9,7 @@ A local RAG (Retrieval-Augmented Generation) application for analyzing research 
 ## View it yourself
 
 View the deployed site (on Vercel) [here](https://folio-snowy-eight.vercel.app/) 
+
 View the [demo](https://drive.google.com/file/d/1WXQxLxEcNa-YH-8Y0tjuXqnNCNcR7Zxv/view?usp=sharing) of me using it for research in another one of my projects
 
 
